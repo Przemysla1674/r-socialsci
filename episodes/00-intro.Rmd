@@ -322,8 +322,9 @@ Or you can do this directly from R by copying and pasting this in your terminal
 
 ```{r download-data, eval=FALSE}
 download.file(
-  "https://raw.githubusercontent.com/datacarpentry/r-socialsci/main/episodes/data/SAFI_clean.csv",
-  "data/SAFI_clean.csv", mode = "wb"
+  dataset = "https://raw.githubusercontent.com/datacarpentry/r-socialsci/main/episodes/data/SAFI_clean.csv",
+  file_name = "data/SAFI_clean.csv", 
+  mode = "wb"
   )
 ```
 
